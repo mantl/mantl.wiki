@@ -15,7 +15,7 @@ Welcome to the Mantl wiki!
 - [Demo of Cisco Mantl - Remmelt Pit](https://www.youtube.com/watch?v=JNYzXlCyB_s)
 - [mantl on ucs](https://www.youtube.com/watch?v=7UocWxKvrCI)
 - [Frank Scholten - Software Circus - Amsterdam Meetup - Oct 22nd 2015 - minimesos in Mantl](https://www.youtube.com/watch?v=iNzJ5SSr75g)
-- [status MANTL January 2016 - Pini Reznik](https://www.youtube.com/watch?v=Vhd62_zsNpw]
+- [status MANTL January 2016 - Pini Reznik](https://www.youtube.com/watch?v=Vhd62_zsNpw)
 - [GOTO 2016 • Building a Modern Infrastructure Stack • Steven Borelli](https://www.youtube.com/watch?v=n8QGk4e3nl4)
 - [UAM with Mantl](https://www.youtube.com/watch?v=1yhdavWoIIk)
 - [Ambari-Mesos stack in Docker containers / Mantl Dev Environment 0.0.1](https://www.youtube.com/watch?v=KIuKUlgNCLM)
