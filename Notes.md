@@ -1,0 +1,5 @@
+- https://github.com/MustWin/kubernetes/tree/master/cluster/images/hyperkube
+- https://github.com/kubernetes/kubernetes/tree/master/cluster/images/hyperkube
+- https://console.cloud.google.com/gcr/images/google-containers/global/hyperkube-amd64?project=google-containers
+- http://janetkuo.github.io/kubernetes/v1.0/docs/getting-started-guides/docker.html
+- https://kubernetes.io/docs/getting-started-guides/minikube/
