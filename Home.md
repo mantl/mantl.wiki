@@ -2,6 +2,7 @@ Welcome to the Mantl wiki!
 
 
 [Read the latest documentation on readthedocs.](http://mantl.readthedocs.org/)
+
 [Docker Courses](https://skillcombo.com/topic/docker/)
 
 ### Videos
